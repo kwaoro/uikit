@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Title1ExtraBold">
+        <item name="android:fontFamily">@font/extrabold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="Title1SemiBold">
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="Title2ExtraBold">
+        <item name="android:fontFamily">@font/extrabold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="Title2SemiBold">
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="Title3SemiBold">
+        <item name="android:fontFamily">@font/semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="Title3Medium">
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="HeadLineMedium">
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="TextMedium">
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+    <style name="CaptionMedium">
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="HeadLineRegular"> <!--добавить над+тайтл2и3иобакапшионаипрост текст-->
+        <item name="android:fontFamily">@font/medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>

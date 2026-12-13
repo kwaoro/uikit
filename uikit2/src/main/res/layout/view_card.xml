@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="215dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="13dp"
+    app:cardElevation="0dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_card">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="32dp"
+            android:text="Schedule"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="210dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="30dp"
+            android:layout_marginTop="67dp"
+            android:text="Easily schedule event/games then find like-minded players for battle. You up for it?"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            android:textStyle="normal" />
+
+        <View
+            android:id="@+id/shadow"
+            android:layout_width="161dp"
+            android:layout_height="20dp"
+            android:layout_marginLeft="237dp"
+            android:layout_marginTop="178dp"
+            android:background="@drawable/vector"
+            android:visibility="gone"
+            />
+
+        <View
+            android:id="@+id/circle"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="@drawable/vector_1"
+            android:layout_marginTop="55dp"
+            android:layout_marginLeft="300dp"
+            android:visibility="gone"
+            />
+
+        <ImageView
+            android:id="@+id/imgCharacter"
+            android:layout_width="142dp"
+            android:layout_height="136dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="28dp"
+            android:layout_marginBottom="24dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/character" />
+
+
+        <ImageView
+            android:id="@+id/imgArrow"
+            android:layout_width="18dp"
+            android:layout_height="12dp"
+            android:layout_gravity="bottom|start"
+            android:layout_marginStart="30dp"
+            android:layout_marginBottom="30dp"
+            android:src="@drawable/forward_arrow"
+            app:tint="@color/white" />
+
+    </FrameLayout>
+
+</com.google.android.material.card.MaterialCardView>

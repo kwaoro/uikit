@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/view_prbtn"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/prbtn"
+        android:layout_width="210dp"
+        android:layout_height="58dp"
+        android:background="@drawable/bg_button_oval"
+        app:backgroundTint="@null"
+        android:fontFamily="@font/extrabold"
+        android:text="Let's combat!"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        tools:ignore="TextSizeCheck" />
+</LinearLayout>
